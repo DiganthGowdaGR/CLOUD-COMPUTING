@@ -24,3 +24,25 @@ This repository is created as part of a **Docker Lab experiment** to understand 
 ---
 
 ##  Project Structure
+ml-docker-PES2UG24CS823/
+├── app.py
+├── Dockerfile
+├── requirements.txt
+├── spam_classifier_model.pkl
+├── tfidf_vectorizer.pkl
+└── templates/
+└── index.html
+
+
+---
+
+## Dockerfile
+The Dockerfile is used to create a Docker image for the ML web application using a lightweight Python base image.
+
+---
+
+## Steps to Run the Project
+
+### 1. Pull the image from Docker Hub
+```bash
+docker pull sharathgrgr/spam-web-app-pes2ug24cs823:v1
